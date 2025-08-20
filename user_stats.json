@@ -1,0 +1,18 @@
+{
+    "7999818491": {
+        "successful_deals": 2832,
+        "balances": {
+            "TON": 383838.0,
+            "XTR": 0,
+            "RUB": 383838393.0
+        }
+    },
+    "5005501869": {
+        "successful_deals": 676,
+        "balances": {
+            "TON": 0,
+            "XTR": 0,
+            "RUB": 10000000.0
+        }
+    }
+}
